@@ -1,0 +1,8 @@
+MP4ToMJPEG 包含 FFmpeg 与 FFprobe Windows 二进制文件。
+
+来源：CODEX FFMPEG @ gyan.dev
+下载地址：https://www.gyan.dev/ffmpeg/builds/ffmpeg-release-essentials.zip
+固定下载 SHA-256：db580001caa24ac104c8cb856cd113a87b0a443f7bdf47d8c12b1d740584a2ec
+构建脚本：tools\build_windows_exe.ps1
+
+本项目使用 gyan.dev 标记为 GPLv3 的 release essentials 构建。重新分发前必须遵守 FFmpeg 及该构建包含组件的全部许可义务。请访问 https://ffmpeg.org/legal.html 获取 FFmpeg 的许可与合规信息。
